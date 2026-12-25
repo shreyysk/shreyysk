@@ -19,7 +19,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/sections/stack.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/sections/stack.svg" width="100%" alt="Tech Stack"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/stack.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/stack.svg" width="100%" alt="Python, JavaScript, Java, Bash, HTML5, CSS3, Railway, Vercel, Netlify, Cloudflare R2, Supabase, Docker, Linux, Django, Flask, Gunicorn, PostgreSQL, Redis, MongoDB, Resend, Git, GitHub, Kali Linux, Burp Suite, Figma, Canva"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/stack.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/stack.svg" width="100%" alt="Python, JavaScript, Java, Bash, HTML5, CSS3, Railway, Vercel, Netlify, Cloudflare R2, Supabase, Docker, Linux, Django, Flask, Gunicorn, PostgreSQL, Redis, MongoDB, Resend, GitHub Actions, Render, Cloudflare Pages, FFmpeg, SQLAlchemy, Git, GitHub, Kali Linux, Burp Suite, Figma, Canva"/></picture>
 
 <br/><br/>
 
@@ -27,7 +27,7 @@
 
 <a href="https://mixmint.site"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/cards/mixmint.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/cards/mixmint.svg" width="100%" alt="MixMint - production DJ music marketplace with a git push to Railway deploy pipeline"/></picture></a>
 
-<a href="https://jupirastudio.in"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/cards/jupira.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/cards/jupira.svg" width="100%" alt="Jupira Studio - project portfolio hosted on Render with Cloudflare"/></picture></a>
+<a href="https://jupirastudio.in"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/cards/jupira.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/cards/jupira.svg" width="100%" alt="Jupira Studio - film studio portfolio on Cloudflare Pages with a Flask API on Render, Neon Postgres, Cloudflare R2 and GitHub Actions"/></picture></a>
 
 <br/><br/>
 
