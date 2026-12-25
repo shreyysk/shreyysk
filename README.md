@@ -23,9 +23,11 @@
 
 <br/><br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/sections/projects.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/sections/projects.svg" width="100%" alt="Featured Project"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/sections/projects.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/sections/projects.svg" width="100%" alt="Featured Projects"/></picture>
 
 <a href="https://mixmint.site"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/cards/mixmint.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/cards/mixmint.svg" width="100%" alt="MixMint - production DJ music marketplace with a git push to Railway deploy pipeline"/></picture></a>
+
+<a href="https://jupirastudio.in"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/light/cards/jupira.svg"/><img src="https://raw.githubusercontent.com/shreyysk/shreyysk/main/assets/dark/cards/jupira.svg" width="100%" alt="Jupira Studio - project portfolio hosted on Render with Cloudflare"/></picture></a>
 
 <br/><br/>
 
