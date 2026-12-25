@@ -18,8 +18,13 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#2dd4bf&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/github-snake.svg?palette=github-light&color_snake=#0d9488
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#2dd4bf
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - name: Frame the snake in a card
+        run: python3 repo/.github/scripts/frame_snake.py
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
