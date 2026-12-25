@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="332" viewBox="0 0 900 332" role="img" aria-label="Experience" fill="none">
+<style>
+.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace}
+@keyframes up{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.in{}
+</style>
+<defs><linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a3e635" stop-opacity=".2"/></linearGradient></defs>
+<rect x="21" y="30" width="2" height="272" rx="1" fill="url(#tl)"/>
+<g class="in" style="animation-delay:0.0s">
+<circle cx="22" cy="38" r="11" fill="#2dd4bf" fill-opacity=".15"/><circle cx="22" cy="38" r="5.5" fill="#2dd4bf"/>
+<rect x="48.75" y="10.75" width="850.5" height="89.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="70" y="42" class="sans" font-size="17" font-weight="700" fill="#e6edf3">AI Artist</text>
+<text x="171" y="42" class="sans" font-size="14" fill="#2dd4bf">@ AppsNDevices</text>
+<rect x="727" y="25" width="151" height="24" rx="12" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".35"/><text x="802" y="41" text-anchor="middle" class="mono" font-size="11.5" fill="#2dd4bf">Aug 2026 – Oct 2026</text>
+<text x="70" y="72" class="sans" font-size="14" fill="#8b949e">Integrated generative AI tools into the production pipeline and ran quality control on model output.</text></g>
+<g class="in" style="animation-delay:0.2s">
+<circle cx="22" cy="142" r="11" fill="#38bdf8" fill-opacity=".15"/><circle cx="22" cy="142" r="5.5" fill="#38bdf8"/>
+<rect x="48.75" y="114.75" width="850.5" height="89.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="70" y="146" class="sans" font-size="17" font-weight="700" fill="#e6edf3">Cyber Security Intern</text>
+<text x="289" y="146" class="sans" font-size="14" fill="#38bdf8">@ EYEQ DOT NET PVT LTD · Mangalore</text>
+<rect x="727" y="129" width="151" height="24" rx="12" fill="#38bdf8" fill-opacity=".12" stroke="#38bdf8" stroke-opacity=".35"/><text x="802" y="145" text-anchor="middle" class="mono" font-size="11.5" fill="#38bdf8">Sep 2025 – Dec 2025</text>
+<text x="70" y="176" class="sans" font-size="14" fill="#8b949e">VAPT, bug hunting and ethical hacking on Kali Linux, testing web apps with Burp Suite.</text></g>
+<g class="in" style="animation-delay:0.4s">
+<circle cx="22" cy="246" r="11" fill="#a3e635" fill-opacity=".15"/><circle cx="22" cy="246" r="5.5" fill="#a3e635"/>
+<rect x="48.75" y="218.75" width="850.5" height="89.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="70" y="250" class="sans" font-size="17" font-weight="700" fill="#e6edf3">Freelance Graphic Designer</text>
+<text x="338" y="250" class="sans" font-size="14" fill="#a3e635">@ Self-employed</text>
+<rect x="727" y="233" width="151" height="24" rx="12" fill="#a3e635" fill-opacity=".12" stroke="#a3e635" stroke-opacity=".35"/><text x="802" y="249" text-anchor="middle" class="mono" font-size="11.5" fill="#a3e635">Aug 2022 – Dec 2024</text>
+<text x="70" y="280" class="sans" font-size="14" fill="#8b949e">Logos, event flyers and thumbnails for DJ artists, from brief to delivery.</text></g>
+</svg>
