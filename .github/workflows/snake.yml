@@ -24,7 +24,9 @@ jobs:
         with:
           path: repo
       - name: Frame the snake in a card
-        run: python3 repo/.github/scripts/frame_snake.py
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" dist
+          python3 repo/.github/scripts/frame_snake.py
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
