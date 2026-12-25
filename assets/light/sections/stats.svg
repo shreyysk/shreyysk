@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img" aria-label="GitHub Stats" fill="none">
+<style>
+.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace}
+@keyframes up{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.flow{animation:flow 1s linear infinite}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#4d7c0f" stop-opacity="0"/></linearGradient></defs>
+<rect x="4" y="11" width="40" height="40" rx="11" fill="#4d7c0f" fill-opacity=".14" stroke="#4d7c0f" stroke-opacity=".5"/>
+<g transform="translate(12 19)" stroke="#4d7c0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 20V11M10 20V4M16 20v-8M21 20H3"/></g>
+<text x="64" y="38" class="sans" font-size="22" font-weight="700" fill="#1f2328">GitHub Stats</text>
+<rect x="235" y="30" width="497" height="2" rx="1" fill="url(#g)" opacity=".7"/>
+<text x="896" y="35" text-anchor="end" class="mono" font-size="12" fill="#818b98"># watch -n 1 commits</text>
+</svg>
