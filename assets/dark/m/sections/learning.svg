@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="56" viewBox="0 0 400 56" role="img" aria-label="Learning Log" fill="none">
+<style>
+.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace}
+@keyframes up{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.flow{animation:flow 1s linear infinite}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient></defs>
+<rect x="2" y="8" width="40" height="40" rx="11" fill="#2dd4bf" fill-opacity=".14" stroke="#2dd4bf" stroke-opacity=".5"/>
+<g transform="translate(10 16)" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M8 7h8M8 11h6"/></g>
+<text x="56" y="36" class="sans" font-size="22" font-weight="700" fill="#e6edf3">Learning Log</text>
+<rect x="223" y="28" width="175" height="2" rx="1" fill="url(#g)" opacity=".7"/>
+</svg>

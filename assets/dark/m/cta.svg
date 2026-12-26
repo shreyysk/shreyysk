@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Hiring for DevOps or Cloud?" fill="none">
+<style>
+.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace}
+@keyframes up{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.flow{animation:flow 1s linear infinite}
+</style>
+<defs><linearGradient id="c" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".18"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".10"/><stop offset="1" stop-color="#a3e635" stop-opacity=".18"/></linearGradient></defs>
+<rect x=".75" y=".75" width="398.5" height="188.5" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="397" height="187" rx="15" fill="url(#c)"/>
+<text x="200.0" y="50" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#e6edf3">Hiring for DevOps or Cloud?</text>
+<text x="200.0" y="82" text-anchor="middle" class="sans" font-size="15" fill="#8b949e">Fresher · available to join immediately</text>
+<text x="200.0" y="104" text-anchor="middle" class="sans" font-size="15" fill="#8b949e">On-site, hybrid or remote</text>
+<rect x="60" y="128" width="280" height="36" rx="18" fill="#a3e635" fill-opacity=".12" stroke="#a3e635" stroke-opacity=".45"/>
+<circle cx="84" cy="146" r="4.5" fill="#a3e635" style="animation:pulse 1.6s infinite"/>
+<text x="210.0" y="151" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#a3e635">Email me · reply in 24h</text>
+</svg>
